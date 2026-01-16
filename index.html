@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عمر الهواري | مطور واجهات أمامية</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .glass {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #4facfe 0%, #00f2fe 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero-bg {
+            background: radial-gradient(circle at top right, #1e293b, #0f172a);
+        }
+    </style>
+</head>
+<body class="bg-slate-900 text-gray-100">
+
+    <!-- Header -->
+    <header class="fixed top-0 w-full z-50 glass">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold gradient-text">عمر الهواري</div>
+            <div class="hidden md:flex space-x-reverse space-x-8">
+                <a href="#home" class="hover:text-cyan-400 transition">الرئيسية</a>
+                <a href="#about" class="hover:text-cyan-400 transition">عني</a>
+                <a href="#skills" class="hover:text-cyan-400 transition">مهاراتي</a>
+                <a href="#contact" class="hover:text-cyan-400 transition">تواصل معي</a>
+            </div>
+            <div class="md:hidden">
+                <i class="fas fa-bars text-2xl cursor-pointer" id="menu-btn"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center pt-20 hero-bg overflow-hidden">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 text-center md:text-right" data-aos="fade-up">
+                <h2 class="text-xl md:text-2xl text-cyan-400 mb-2">أهلاً بكم، أنا</h2>
+                <h1 class="text-5xl md:text-7xl font-bold mb-6">عمر الهواري</h1>
+                <p class="text-xl text-gray-400 mb-8 leading-relaxed">
+                    طالب في كلية الحاسبات والمعلومات، شغوف بتصميم واجهات المستخدم (Frontend) وخبير في برامج الأوفيس (Microsoft Word). أسعى دائماً لتحويل الأفكار إلى واقع رقمي جذاب.
+                </p>
+                <div class="flex flex-wrap justify-center md:justify-start gap-4">
+                    <a href="#contact" class="bg-cyan-600 hover:bg-cyan-500 text-white px-8 py-3 rounded-full font-bold transition transform hover:scale-105 shadow-lg shadow-cyan-500/20">تواصل معي الآن</a>
+                    <a href="https://www.facebook.com/profile.php?id=100008588523270" target="_blank" class="glass border border-gray-600 px-8 py-3 rounded-full font-bold hover:bg-white hover:text-slate-900 transition">فيسبوك</a>
+                </div>
+            </div>
+            <div class="md:w-1/2 mt-12 md:mt-0 flex justify-center relative">
+                <div class="w-64 h-64 md:w-80 md:h-80 rounded-full border-4 border-cyan-500 p-2 relative z-10 overflow-hidden bg-slate-800 flex items-center justify-center">
+                    <i class="fas fa-user-tie text-8xl text-cyan-500"></i>
+                  <img src="صورة واتساب بتاريخ 2025-11-13 في 19.24.03_e40079b2.jpg" alt="صورتي " width="1300px" height="500px">
+
+                    <!-- Replace with actual photo later: <img src="your-photo.jpg" class="w-full h-full object-cover rounded-full" alt="عمر الهواري"> -->
+                </div>
+                <div class="absolute w-72 h-72 md:w-96 md:h-96 bg-cyan-500/10 rounded-full filter blur-3xl -z-0"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-slate-800/50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">من أنا؟</h2>
+                <div class="w-20 h-1 bg-cyan-500 mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6 text-gray-300 text-lg leading-loose">
+                    <p>أنا طالب في كلية الحاسبات والمعلومات، أمتلك شغفاً كبيراً بتكنولوجيا المعلومات وتصميم المواقع الإلكترونية. أركز في عملي على الجانب الإبداعي والوظيفي في آن واحد.</p>
+                    <p>أحب تحويل الأكواد البرمجية إلى تجارب مستخدم مميزة، وأهتم جداً بالتفاصيل التي تجعل الموقع سهل الاستخدام وجذاباً بصرياً.</p>
+                    <ul class="space-y-3">
+                        <li><i class="fas fa-check-circle text-cyan-500 ml-2"></i> تطوير واجهات أمامية حديثة (Frontend Development)</li>
+                        <li><i class="fas fa-check-circle text-cyan-500 ml-2"></i> تنسيق وكتابة التقارير والمستندات (Word Expert)</li>
+                        <li><i class="fas fa-check-circle text-cyan-500 ml-2"></i> تصميم مواقع متجاوبة مع كافة الشاشات</li>
+                    </ul>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="glass p-6 rounded-2xl text-center">
+                        <i class="fas fa-laptop-code text-4xl text-cyan-500 mb-4"></i>
+                        <h3 class="font-bold">تصميم المواقع</h3>
+                    </div>
+                    <div class="glass p-6 rounded-2xl text-center">
+                        <i class="fas fa-file-word text-4xl text-cyan-500 mb-4"></i>
+                        <h3 class="font-bold">خبرة Word</h3>
+                    </div>
+                    <div class="glass p-6 rounded-2xl text-center">
+                        <i class="fas fa-graduation-cap text-4xl text-cyan-500 mb-4"></i>
+                        <h3 class="font-bold">طالب حاسبات</h3>
+                    </div>
+                    <div class="glass p-6 rounded-2xl text-center">
+                        <i class="fas fa-rocket text-4xl text-cyan-500 mb-4"></i>
+                        <h3 class="font-bold">طموح عالي</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">المهارات والخبرات</h2>
+                <div class="w-20 h-1 bg-cyan-500 mx-auto"></div>
+            </div>
+            <div class="max-w-3xl mx-auto space-y-8">
+                <!-- Skill 1 -->
+                <div>
+                    <div class="flex justify-between mb-2">
+                        <span>Frontend Development (HTML, CSS, JS)</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="w-full bg-slate-700 h-2 rounded-full overflow-hidden">
+                        <div class="bg-cyan-500 h-full w-[85%] transition-all duration-1000"></div>
+                    </div>
+                </div>
+                <!-- Skill 2 -->
+                <div>
+                    <div class="flex justify-between mb-2">
+                        <span>Web Design (UI/UX)</span>
+                        <span>80%</span>
+                    </div>
+                    <div class="w-full bg-slate-700 h-2 rounded-full overflow-hidden">
+                        <div class="bg-cyan-500 h-full w-[80%] transition-all duration-1000"></div>
+                    </div>
+                </div>
+                <!-- Skill 3 -->
+                <div>
+                    <div class="flex justify-between mb-2">
+                        <span>Microsoft Word Expert</span>
+                        <span>95%</span>
+                    </div>
+                    <div class="w-full bg-slate-700 h-2 rounded-full overflow-hidden">
+                        <div class="bg-cyan-500 h-full w-[95%] transition-all duration-1000"></div>
+                    </div>
+                </div>
+                <!-- Skill 4 -->
+                <div>
+                    <div class="flex justify-between mb-2">
+                        <span>Problem Solving</span>
+                        <span>75%</span>
+                    </div>
+                    <div class="w-full bg-slate-700 h-2 rounded-full overflow-hidden">
+                        <div class="bg-cyan-500 h-full w-[75%] transition-all duration-1000"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-slate-800/50">
+        <div class="container mx-auto px-6 text-center">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">تواصل معي</h2>
+                <div class="w-20 h-1 bg-cyan-500 mx-auto"></div>
+                <p class="mt-4 text-gray-400">أنا متاح دائماً للنقاش حول مشاريعكم وأفكاركم</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- WhatsApp -->
+                <a href="https://wa.me/201011644742" target="_blank" class="glass p-8 rounded-2xl hover:bg-green-600/20 transition group">
+                    <i class="fab fa-whatsapp text-5xl text-green-500 mb-4 group-hover:scale-110 transition"></i>
+                    <h3 class="text-xl font-bold mb-2">واتساب</h3>
+                    <p class="text-gray-400">01011644742</p>
+                </a>
+                <!-- Phone -->
+                <a href="tel:01011644742" class="glass p-8 rounded-2xl hover:bg-cyan-600/20 transition group">
+                    <i class="fas fa-phone text-5xl text-cyan-500 mb-4 group-hover:scale-110 transition"></i>
+                    <h3 class="text-xl font-bold mb-2">اتصال هاتفي</h3>
+                    <p class="text-gray-400">01011644742</p>
+                </a>
+                <!-- Facebook -->
+                <a href="https://www.facebook.com/share/1KfiS8yDdA/" target="_blank" class="glass p-8 rounded-2xl hover:bg-blue-600/20 transition group">
+                    <i class="fab fa-facebook text-5xl text-blue-500 mb-4 group-hover:scale-110 transition"></i>
+                    <h3 class="text-xl font-bold mb-2">فيسبوك</h3>
+                    <p class="text-gray-400">Omar Al Bakr Al-Hawari</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-10 border-t border-gray-800">
+        <div class="container mx-auto px-6 text-center text-gray-500">
+            <p>&copy; 2023 عمر الهواري. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple menu toggle for mobile
+        const menuBtn = document.getElementById('menu-btn');
+        // Mobile menu functionality could be expanded here
+        
+        // Smooth scroll for internal links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
